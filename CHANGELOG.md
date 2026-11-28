@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.7.5 (2026-11-29)
+
+- 重建元呈 Agent Plugin，修复 marketplace `shortDescription` 在词中断开的问题；插件版本继续与源技能版本同步。
+- CLI、MCP 工具、参数和输出结构不变；0.7.4 可直接升级。
+
 ## v0.7.4 (2026-11-28)
 
 - 新增 MCP 启动入口：`bin/yotta-present.js`，默认启动 stdio MCP server（`scripts/yotta_present_mcp.py`），需要 Python 3.8+。

@@ -7,12 +7,12 @@
     "url": "https://github.com/YottaMeta/yotta-present",
     "source": "github"
   },
-  "version": "0.7.4",
+  "version": "0.7.5",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@yottameta/yotta-present",
-      "version": "0.7.4",
+      "version": "0.7.5",
       "transport": {
         "type": "stdio"
       }
