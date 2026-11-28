@@ -207,12 +207,15 @@ AI **首次使用本技能时自动完成配置**（把 server 写入 `mcpServer
 }
 ```
 
+- `npx -y @yottameta/yotta-present`（不带安装参数）会启动这个 stdio server，需要 Python 3.8+；`--agent` / `--dir` / `--list` 仍委托安装器。
 - `present_result`：`content`（JSON / Markdown / 纯文本）+ 可选 `form` / `title` / `output`(md|text|both|json) / `svg` / `explain`；`form=chart` + `chart_data` 复用 12 图内核（bar / line / pie / radar / scatter / histogram / funnel / waterfall / word_cloud / sankey / spreadsheet / treemap），本地 SVG 或 data URI。
 - `present_forms`：列出开源基线 8 种形态（只读）。
 
 ## 安装
 
 四种方式任选（推荐方式一）：
+
+不带安装参数运行会启动 MCP server；安装请传 `--agent` / `--dir` / `--list`。
 
 **方式一：npx 一行装（走 npm 源）**
 

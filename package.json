@@ -1,6 +1,6 @@
 {
   "name": "@yottameta/yotta-present",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "description": "YuanCheng (元呈) — a universal result-presentation layer for AI agents: turn any AI output (JSON / Markdown / plain text) into a standard content object, pick a presentation form (conclusion card / table / checklist / prose / metric board / QA card / report / chart), and render copyable Markdown + plain text with optional local SVG. Local offline (Python 3.8+ standard library); 12-chart SVG kernel; R3 editable SVG cards (conclusion / metrics / table + scenario templates + brand tokens, open-source demo); MCP server with present_result tool; not a chart tool.",
   "license": "MIT",
   "keywords": [
@@ -13,6 +13,7 @@
   "files": [
     "SKILL.md",
     "skill-manifest.json",
+    "server.json",
     "LICENSE",
     "README.md",
     "README.zh-CN.md",
@@ -26,7 +27,8 @@
     "!scripts/__pycache__",
     "!**/__pycache__",
     "!**/*.pyc",
-    "!scripts/test_*.py"
+    "!scripts/test_*.py",
+    "!scripts/test_*.js"
   ],
   "repository": {
     "type": "git",
@@ -36,10 +38,13 @@
     "access": "public"
   },
   "bin": {
-    "yotta-present": "bin/install.js"
+    "yotta-present": "bin/yotta-present.js"
   },
   "mcpName": "io.github.YottaMeta/yotta-present",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
-    "test": "python scripts/test_yotta_present.py && python scripts/test_yotta_card.py"
+    "test": "python scripts/test_yotta_present.py && python scripts/test_yotta_card.py && node scripts/test_bin_launcher.js"
   }
 }

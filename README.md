@@ -217,12 +217,15 @@ with identical output and no functionality is lost. Tools: `present_result` (wit
 }
 ```
 
+- `npx -y @yottameta/yotta-present` (no install flags) starts this stdio server; Python 3.8+ is required. `--agent` / `--dir` / `--list` still delegate to the installer.
 - `present_result`: `content` (JSON / Markdown / plain text) + optional `form` / `title` / `output`(md|text|both|json) / `svg` / `explain`; `form=chart` + `chart_data` reuses the 12-chart kernel (bar / line / pie / radar / scatter / histogram / funnel / waterfall / word_cloud / sankey / spreadsheet / treemap), local SVG or data URI.
 - `present_forms`: list the 8 open-source baseline forms (read-only).
 
 ## Install
 
 Choose one of four (method 1 recommended):
+
+Running the package without install flags starts the MCP server; pass `--agent` / `--dir` / `--list` to install.
 
 **Method 1: npx one-liner (npm registry)**
 

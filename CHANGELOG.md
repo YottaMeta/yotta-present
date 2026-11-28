@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.7.4 (2026-11-28)
+
+- 新增 MCP 启动入口：`bin/yotta-present.js`，默认启动 stdio MCP server（`scripts/yotta_present_mcp.py`），需要 Python 3.8+。
+- `bin` 调整：`yotta-present` 改为启动入口（无参数启动 MCP server），安装参数（`--agent` / `--dir` / `--list` / `-g` / `--dry-run` / `--yes`）仍委托 `bin/install.js`。
+- 新增 `server.json` 与 `publish-mcp.yml`，用于官方 MCP Registry；描述收敛到 100 字符内。
+- 新增 `scripts/test_bin_launcher.js`（版本、帮助、命令解析与 MCP initialize 冒烟）。
+- 渲染行为、CLI 参数、MCP 工具与输出结构不变。
+
 ## v0.7.3 (2026-11-05)
 
 - 质量门禁与打包文档修正；发布前测试接入。
